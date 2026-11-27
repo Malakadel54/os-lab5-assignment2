@@ -17,8 +17,8 @@ You need Linux with `gcc` and `make`.
 
 ```bash
 sudo apt install gcc make
-git clone <your-repository-url>
-cd <repository-folder>
+git clone https://github.com/Malakadel54/os-lab5-assignment2
+cd os-lab5-assignment2
 ```
 
 ## Usage
